@@ -16,7 +16,7 @@ run:
 	./$(EXE)
 all: $(EXE)
 
-.PHONY: all clean
+.PHONY: run all clean
 
 $(EXE): $(OBJ) | $(BIN_DIR)
 	g++ $(LDFLAGS) $^ $(LDLIBS) -o $@
